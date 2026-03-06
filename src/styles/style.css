@@ -1,0 +1,218 @@
+body {
+  background-color: #e2e2e2;
+  font-family: "roboto", sans-serif;
+}
+.main__container {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.header__container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  margin-bottom: 30px;
+  width: 100vw;
+  padding: 0.75rem 2rem;
+}
+.header__content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5rem;
+  width: 100%;
+  margin: 1rem;
+}
+.header__title {
+  color: #3b5bdb;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+.header__input--search {
+  width: 300px;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  background-color: #ebebeb;
+}
+
+.form__container {
+  display: block;
+  background-color: white;
+  margin-top: 15px;
+  margin: auto;
+  padding: 35px;
+  border: solid black 1px;
+  border-radius: 10px;
+  height: 200px;
+  width: 800px;
+  border-color: transparent;
+  justify-content: center;
+  align-items: center;
+}
+#input_title {
+  width: 450px;
+}
+.form__title,
+h2 {
+  font-size: 22px;
+  margin-bottom: 35px;
+}
+.input__box {
+  background-color: #ebebeb;
+  height: 35px;
+  border: transparent;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px;
+  padding-left: 10px;
+}
+.form__input--priority {
+  height: 45px;
+  width: 15vw;
+  cursor: pointer;
+}
+.form__input-container {
+  display: flex;
+  color: #ebebeb;
+  justify-content: space-between;
+  width: 800px;
+}
+.form__button--add-task {
+  background-color: #3b5bdb;
+  color: white;
+  border-radius: 5px;
+  border: transparent;
+  height: 50px;
+  width: 800px;
+  margin-top: 35px;
+  justify-content: center;
+  cursor: pointer;
+}
+.tasks__container {
+  background-color: white;
+  width: 800px;
+  height: auto;
+  border-radius: 10px;
+  border: transparent;
+  margin-top: 35px;
+  padding: 35px;
+}
+.tasks__list {
+  padding-left: 35px;
+  position: relative;
+}
+.task-info__container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.task__item {
+  display: flex;
+  width: 100%;
+  margin-bottom: 5%;
+  justify-content: space-between;
+  background-color: #f1f3f5;
+}
+.task__button--remove-task {
+  background-image: url(../assets/trash-icon.svg);
+  border: none;
+  background-repeat: no-repeat;
+  cursor: pointer;
+}
+.span-normal {
+  display: inline-block;
+  border-radius: 50%;
+  width: 8px;
+  height: 8px;
+  background-color: #028302;
+  left: 0%;
+}
+.span-important {
+  display: inline-block;
+  border-radius: 50%;
+  width: 8px;
+  height: 8px;
+  background-color: #f3a703;
+  left: 0%;
+}
+.span-urgent {
+  display: inline-block;
+  border-radius: 50%;
+  width: 8px;
+  height: 8px;
+  background-color: #e40404;
+  left: 0%;
+}
+.toast {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  background-color: #3b5bdb;
+  color: white;
+  padding: 0.75rem 1.25rem;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  opacity: 0;
+  transform: translateY(10px);
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+  pointer-events: none;
+}
+.toast--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.task--done p {
+  text-decoration: line-through;
+  opacity: 0.45;
+}
+
+.task--done {
+  opacity: 0.6;
+}
+
+.task__item p {
+  cursor: pointer;
+}
+.header__filters {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.filter__buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.filter__btn {
+  background: transparent;
+  border: 1px solid #d0d0d0;
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #555;
+}
+
+.filter__btn:hover {
+  border-color: #3b5bdb;
+  color: #3b5bdb;
+}
+
+.filter__btn--active {
+  background-color: #3b5bdb;
+  border-color: #3b5bdb;
+  color: white;
+}
